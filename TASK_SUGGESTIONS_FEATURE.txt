@@ -1,0 +1,50 @@
+TASK SUGGESTIONS FEATURE
+
+WHAT WAS ADDED:
+- Task suggestion list that appears below difficulty buttons
+- Different suggestions for each difficulty level (Low/Moderate/High)
+- Dynamic updates when user clicks different difficulty buttons
+- Clean bullet-point list design matching the reference image
+
+TASK SUGGESTIONS BY DIFFICULTY:
+
+LOW (10 points):
+• Quick stretching routine
+• Review notes
+• Short breathing exercise
+
+MODERATE (20 points):
+• Complete a focused work session
+• Practice for 20 minutes
+• Read a chapter
+
+HIGH (30 points):
+• Deep work session
+• Intensive practice routine
+• Complete a major milestone
+
+VISUAL DESIGN:
+- Card with border and padding
+- Header: "Suggested tasks for [difficulty] difficulty:"
+- Bullet points with primary color dots
+- Muted text color for suggestions
+- Responsive spacing
+
+USER EXPERIENCE:
+- Helps users understand what to do for each difficulty
+- Provides concrete examples of tasks
+- Updates instantly when difficulty changes
+- Encourages task completion with clear guidance
+
+LOCATION:
+- File: src/pages/HabitDetails.tsx
+- Section: Complete Task ✅ card
+- Position: Below difficulty buttons, above feedback input
+
+IMPLEMENTATION:
+- TASK_SUGGESTIONS constant with arrays for each level
+- Dynamic rendering based on selectedDifficulty state
+- Map function to render list items
+- Semantic design tokens for styling
+
+All features working and tested!

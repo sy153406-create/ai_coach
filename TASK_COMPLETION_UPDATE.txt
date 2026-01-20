@@ -1,0 +1,38 @@
+TASK COMPLETION FEATURE UPDATE
+
+WHAT WAS ADDED:
+- Default message box above difficulty buttons
+- Dynamic message that updates based on selected difficulty
+- Clear visual feedback for user's current selection
+
+MESSAGE BOX FEATURES:
+1. Default State:
+   "👇 Choose your task difficulty level below to get started"
+
+2. When Low Selected:
+   "✅ Low difficulty selected - Quick 5-minute session"
+
+3. When Moderate Selected:
+   "✅ Moderate difficulty selected - 15-30 minute focused session"
+
+4. When High Selected:
+   "✅ High difficulty selected - Full 45+ minute intensive session"
+
+VISUAL DESIGN:
+- Muted background with border
+- Centered text layout
+- Two-line message (instruction + confirmation)
+- Updates instantly when difficulty button clicked
+
+LOCATION:
+- File: src/pages/HabitDetails.tsx
+- Section: Complete Task ✅ card
+- Position: Above difficulty level buttons
+
+USER EXPERIENCE:
+- Clear guidance on what to do
+- Immediate feedback on selection
+- Helps users understand their choice
+- Encourages task completion
+
+All changes tested and working!

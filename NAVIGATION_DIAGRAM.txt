@@ -1,0 +1,155 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║                   AI HABIT COACH - NAVIGATION FLOW                   ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                         LOGIN/SIGNUP PAGE                            │
+│                          (index.html)                                │
+│                                                                       │
+│  ┌───────────────────────────────────────────────────────────────┐  │
+│  │  🎯 AI Habit Coach                                            │  │
+│  │  Build habits. Track progress. Stay consistent.              │  │
+│  │                                                               │  │
+│  │  📧 Email: _______________                                    │  │
+│  │  🔒 Password: _______________                                 │  │
+│  │                                                               │  │
+│  │  [Sign In →]                                                  │  │
+│  │                                                               │  │
+│  │  Don't have an account? [Sign Up Free]                       │  │
+│  └───────────────────────────────────────────────────────────────┘  │
+└─────────────────────────────────────────────────────────────────────┘
+                                    │
+                                    │ Login/Signup Success
+                                    ↓
+┌─────────────────────────────────────────────────────────────────────┐
+│                          DASHBOARD PAGE                              │
+│                        (dashboard.html)                              │
+│                                                                       │
+│  ┌──────────────┐  ┌──────────────────────────────────────────────┐ │
+│  │  SIDEBAR     │  │  MAIN CONTENT                                │ │
+│  │              │  │                                              │ │
+│  │ 🎯 AI Habit  │  │  Dashboard                    👤 user@email │ │
+│  │    Coach     │  │                               [Logout]      │ │
+│  │              │  │                                              │ │
+│  │ ┌──────────┐ │  │  🔥 Productive Week  ⚡ Focus Lesson        │ │
+│  │ │📊Dashboard│ │  │  👑 Consistency King  🚀 Discipline Up     │ │
+│  │ └──────────┘ │  │                                              │ │
+│  │ [🎯My Habits]│  │  ┌─────────────────┐  ┌──────────────────┐  │ │
+│  │ [🤖AI Coach ]│  │  │ Your Habits     │  │ 🤖 AI Coach      │  │
+│  │              │  │  │ • Habit 1  80%  │  │ Welcome! Ready   │  │
+│  │ Current      │  │  │ • Habit 2  60%  │  │ to build great   │  │
+│  │ Streak       │  │  │ • Habit 3  90%  │  │ habits today? 💪 │  │
+│  │ 15 🔥        │  │  │                 │  │                  │  │
+│  │              │  │  │ [➕ Add Habit]  │  │ [Open Full Chat] │  │
+│  │ Total Points │  │  └─────────────────┘  └──────────────────┘  │ │
+│  │ 450 ⭐       │  │                                              │ │
+│  │              │  │  ┌────────────────────────────────────────┐  │ │
+│  │ Total Habits │  │  │ 📈 Progress Chart                      │  │ │
+│  │ 3            │  │  │ [Line graph showing weekly progress]   │  │ │
+│  └──────────────┘  │  └────────────────────────────────────────┘  │ │
+│                    └──────────────────────────────────────────────┘ │
+└─────────────────────────────────────────────────────────────────────┘
+         │                           │                           │
+         │ Click My Habits           │ Click AI Coach            │
+         ↓                           ↓                           │
+┌─────────────────────────┐  ┌─────────────────────────┐         │
+│   MY HABITS PAGE        │  │   AI COACH PAGE         │         │
+│   (my-habits.html)      │  │   (ai-chat.html)        │         │
+│                         │  │                         │         │
+│  ┌───────────────────┐  │  │  ┌───────────────────┐  │         │
+│  │ 🎯 AI Habit Coach │  │  │  │ 🎯 AI Habit Coach │  │         │
+│  │                   │  │  │  │                   │  │         │
+│  │ [Dashboard]       │  │  │  │ [Dashboard]       │  │         │
+│  │ [My Habits] ✓     │  │  │  │ [My Habits]       │  │         │
+│  │ [AI Coach]        │  │  │  │ [AI Coach] ✓      │  │         │
+│  │ [Logout]          │  │  │  │ [Logout]          │  │         │
+│  └───────────────────┘  │  │  └───────────────────┘  │         │
+│                         │  │                         │         │
+│  My Habits              │  │  AI Coach Chat          │         │
+│                         │  │                         │         │
+│  [Create] [Templates]   │  │  ┌──────────────────┐  │         │
+│  [My Habits List]       │  │  │ 🤖 AI: Welcome!  │  │         │
+│                         │  │  │ 👤 You: Help me  │  │         │
+│  ┌───────────────────┐  │  │  │ 🤖 AI: Sure!     │  │         │
+│  │ Create New Habit  │  │  │  │ 👤 You: Thanks   │  │         │
+│  │                   │  │  │  └──────────────────┘  │         │
+│  │ Name: _________   │  │  │                         │         │
+│  │ Category: ▼       │  │  │  Message: ___________   │         │
+│  │ Difficulty: ○○○   │  │  │  [Send]                 │         │
+│  │                   │  │  │                         │         │
+│  │ [Create Habit]    │  │  │  [Clear Chat]           │         │
+│  └───────────────────┘  │  │                         │         │
+│                         │  │                         │         │
+│  12 Habit Templates     │  │  Pattern-based AI       │         │
+│  • Morning Exercise 🏃  │  │  • Greeting responses   │         │
+│  • Read Books 📚        │  │  • Progress tracking    │         │
+│  • Meditation 🧘        │  │  • Motivation tips      │         │
+│  • Drink Water 💧       │  │  • Streak advice        │         │
+│  [Use Template]         │  │  • Focus guidance       │         │
+│                         │  │                         │         │
+└─────────────────────────┘  └─────────────────────────┘         │
+         │                           │                           │
+         └───────────────┬───────────┘                           │
+                         │                                       │
+                         │ Click Dashboard                       │
+                         └───────────────────────────────────────┘
+
+╔══════════════════════════════════════════════════════════════════════╗
+║                        NAVIGATION SUMMARY                            ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+PAGES:
+------
+1. index.html      → Login/Signup (Entry point)
+2. dashboard.html  → Main Dashboard (After login)
+3. my-habits.html  → Habit Management (Create, edit, delete habits)
+4. ai-chat.html    → AI Coach Chat (Get motivation and advice)
+
+NAVIGATION LINKS:
+-----------------
+• index.html → dashboard.html (after login/signup)
+• dashboard.html ↔ my-habits.html ↔ ai-chat.html (bidirectional)
+• All pages → index.html (logout)
+
+AUTHENTICATION:
+---------------
+• Login/Signup stores token in localStorage
+• All protected pages check for token
+• No token → redirect to index.html
+• Logout clears token and redirects to index.html
+
+KEY FEATURES:
+-------------
+• Sidebar navigation (dashboard)
+• Header navigation (my-habits, ai-chat)
+• Active state highlighting
+• Responsive design
+• Smooth transitions
+• Consistent styling
+
+BUTTONS & ACTIONS:
+------------------
+Dashboard:
+  • "Add New Habit" → my-habits.html
+  • "Open Full Chat" → ai-chat.html
+  • Habit click → Details modal
+
+My Habits:
+  • "Create Habit" → API call
+  • "Use Template" → Auto-fill form
+  • "Edit/Delete" → Modals
+
+AI Chat:
+  • "Send" → AI response
+  • "Clear Chat" → Reset conversation
+
+All Pages:
+  • "Logout" → Clear storage → index.html
+
+STORAGE:
+--------
+• token / authToken → JWT authentication
+• user / currentUser → User data
+• Cleared on logout
+
+STATUS: ✅ COMPLETE AND PRODUCTION READY

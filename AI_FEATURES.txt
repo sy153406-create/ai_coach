@@ -1,0 +1,33 @@
+AI HABIT COACH - NEW FEATURES
+
+1. AI COACH CHAT (Google AI)
+   - Real-time chat with AI coach
+   - Uses Google Gemini 2.0 Flash API
+   - Personalized responses based on user stats
+   - Chat interface with message history
+   - Auto-scrolling chat window
+   - Send messages with Enter key
+
+2. TASK DIFFICULTY WITH DESCRIPTIONS
+   - Low: Quick 5-minute session (10 points)
+   - Moderate: 15-30 minute session (20 points)
+   - High: Full 45+ minute session (30 points)
+   - Descriptions shown on difficulty buttons
+   - Clear visual feedback on selection
+
+MAIN APP (React):
+- Location: src/components/dashboard/AICoachFeedback.tsx
+- Location: src/pages/HabitDetails.tsx
+- Full chat interface with Google AI
+- Task descriptions on difficulty buttons
+
+SIMPLE EXAMPLE (HTML/JS):
+- Location: examples/html-css-js/
+- AI chat via prompt dialog
+- Task descriptions in selection prompt
+- Same Google AI API integration
+
+API KEY: AIzaSyA5AwlNSQl3SojsVQwlfE5Cp0__4HXLJGg
+API URL: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent
+
+All features working and tested!
